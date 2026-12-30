@@ -992,9 +992,9 @@ img {
 
 .card-stack {
   position: absolute;
-  top: 10.5%;
+  top: 5%;
   left: 50%;
-  width: 76%;
+  width: 85%;
   height: 70%;
   overflow: visible;
   transform: translateX(-50%);
@@ -1045,7 +1045,7 @@ img {
   --card-transform:
     translate3d(0, 0, 0)
     rotate(0deg)
-    scale(1);
+    scale(1.10);
   --card-filter: blur(0);
   --card-opacity: 1;
 
@@ -1053,9 +1053,10 @@ img {
   touch-action: pan-y;
 }
 
+
 .deity-card-left {
   --card-transform:
-    translate3d(-11%, 1.5%, 0)
+    translate3d(-17%, 1.5%, 0)
     rotate(-4deg)
     scale(0.96);
   --card-filter: blur(3px);
@@ -1067,7 +1068,7 @@ img {
 
 .deity-card-right {
   --card-transform:
-    translate3d(11%, 1.5%, 0)
+    translate3d(17%, 1.5%, 0)
     rotate(4deg)
     scale(0.96);
   --card-filter: blur(2px);
@@ -1079,7 +1080,7 @@ img {
 
 .deity-card-far-left {
   --card-transform:
-    translate3d(-19%, 2.5%, 0)
+    translate3d(-25%, 2.5%, 0)
     rotate(-6deg)
     scale(0.92);
   --card-filter: blur(5px);
@@ -1091,7 +1092,7 @@ img {
 
 .deity-card-far-right {
   --card-transform:
-    translate3d(19%, 2.5%, 0)
+    translate3d(25%, 2.5%, 0)
     rotate(6deg)
     scale(0.92);
   --card-filter: blur(5px);
@@ -1111,6 +1112,7 @@ img {
   filter: none;
   opacity: 1;
 }
+
 
 /* 两个方向共用完全相同的时长和缓动 */
 
@@ -1198,7 +1200,7 @@ img {
     transform:
       translate3d(0, 0, 0)
       rotate(0deg)
-      scale(1);
+      scale(1.10);
     filter: blur(0);
     opacity: 1;
   }
@@ -1220,7 +1222,7 @@ img {
   100% {
     z-index: 2;
     transform:
-      translate3d(-11%, 1.5%, 0)
+      translate3d(-17%, 1.5%, 0)
       rotate(-4deg)
       scale(0.96);
     filter: blur(3px);
@@ -1235,7 +1237,7 @@ img {
   38% {
     z-index: 3;
     transform:
-      translate3d(11%, 1.5%, 0)
+      translate3d(17%, 1.5%, 0)
       rotate(4deg)
       scale(0.96);
     filter: blur(2px);
@@ -1251,7 +1253,7 @@ img {
     transform:
       translate3d(0, 0, 0)
       rotate(0deg)
-      scale(1);
+      scale(1.10);
     filter: blur(0);
     opacity: 1;
   }
@@ -1262,7 +1264,7 @@ img {
 @keyframes card-left-to-hidden {
   from {
     transform:
-      translate3d(-11%, 1.5%, 0)
+      translate3d(-17%, 1.5%, 0)
       rotate(-4deg)
       scale(0.96);
     filter: blur(3px);
@@ -1271,7 +1273,7 @@ img {
 
   to {
     transform:
-      translate3d(-19%, 2.5%, 0)
+      translate3d(-25%, 2.5%, 0)
       rotate(-6deg)
       scale(0.92);
     filter: blur(5px);
@@ -1285,7 +1287,7 @@ img {
   0%,
   38% {
     transform:
-      translate3d(19%, 2.5%, 0)
+      translate3d(25%, 2.5%, 0)
       rotate(6deg)
       scale(0.92);
     filter: blur(5px);
@@ -1294,7 +1296,7 @@ img {
 
   100% {
     transform:
-      translate3d(11%, 1.5%, 0)
+      translate3d(17%, 1.5%, 0)
       rotate(4deg)
       scale(0.96);
     filter: blur(2px);
@@ -1313,7 +1315,7 @@ img {
     transform:
       translate3d(0, 0, 0)
       rotate(0deg)
-      scale(1);
+      scale(1.10);
     filter: blur(0);
     opacity: 1;
   }
@@ -1335,7 +1337,7 @@ img {
   100% {
     z-index: 3;
     transform:
-      translate3d(11%, 1.5%, 0)
+      translate3d(17%, 1.5%, 0)
       rotate(4deg)
       scale(0.96);
     filter: blur(2px);
@@ -1350,7 +1352,7 @@ img {
   38% {
     z-index: 2;
     transform:
-      translate3d(-11%, 1.5%, 0)
+      translate3d(-17%, 1.5%, 0)
       rotate(-4deg)
       scale(0.96);
     filter: blur(3px);
@@ -1366,7 +1368,7 @@ img {
     transform:
       translate3d(0, 0, 0)
       rotate(0deg)
-      scale(1);
+      scale(1.10);
     filter: blur(0);
     opacity: 1;
   }
@@ -1377,7 +1379,7 @@ img {
 @keyframes card-right-to-hidden {
   from {
     transform:
-      translate3d(11%, 1.5%, 0)
+      translate3d(17%, 1.5%, 0)
       rotate(4deg)
       scale(0.96);
     filter: blur(2px);
@@ -1386,7 +1388,7 @@ img {
 
   to {
     transform:
-      translate3d(19%, 2.5%, 0)
+      translate3d(25%, 2.5%, 0)
       rotate(6deg)
       scale(0.92);
     filter: blur(5px);
@@ -1400,7 +1402,7 @@ img {
   0%,
   38% {
     transform:
-      translate3d(-19%, 2.5%, 0)
+      translate3d(-25%, 2.5%, 0)
       rotate(-6deg)
       scale(0.92);
     filter: blur(5px);
@@ -1409,7 +1411,7 @@ img {
 
   100% {
     transform:
-      translate3d(-11%, 1.5%, 0)
+      translate3d(-17%, 1.5%, 0)
       rotate(-4deg)
       scale(0.96);
     filter: blur(3px);
@@ -1417,13 +1419,14 @@ img {
   }
 }
 
+
 /* 神明详情页“选择 TA”按钮 */
 
 .detail-page .design-stage > .wide-action {
   position: absolute;
   z-index: 12;
   left: 50%;
-  bottom: 10.8%;
+  bottom: 8.8%;
 
   /*
    * 参考图页面宽度为 1638px，
@@ -1465,7 +1468,7 @@ img {
 .detail-swipe-tip {
   position: absolute;
   z-index: 12;
-  bottom: 7.2%;
+  bottom: 17%;
   left: 50%;
   width: 100%;
   margin: 0;
@@ -2774,4 +2777,6 @@ img {
       translate3d(-50%, 0, 0);
   }
 }
+
+
 
